@@ -1,0 +1,49 @@
+.app {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(135deg, #fff8f8, #f3f4f6);
+  min-height: 100vh;
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+select, button {
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff4757;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  padding: 0 2rem;
+}
+
+.product-card {
+  background: white;
+  border-radi

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Recommender</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🛍️ Product Recommender</h1>
+      <button id="themeToggle">🌙</button>
+    </header>
+
+    <div class="container">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for a product..." />
+      </div>
+
+      <h2 class="section-title">All Products</h2>
+      <div id="productList" class="products"></div>
+
+      <div id="recommendations" class="recommendations hidden">
+        <h2>Recommended for You</h2>
+        <div id="recommendationList" class="products"></div>
+      </div>
+    </div>
+
+    <footer>© 2025 SmartShop | Made with 💙 by Hritu</footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
